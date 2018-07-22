@@ -1,1 +1,1 @@
-Welcome to the Lepton2 wiki!
+Welcome to the Lepton wiki!
